@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAMA EMPIRE</title>
+    <!-- Use Tailwind CSS for a professional, clean design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use a clean font like Inter, similar to Google's aesthetic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* Define a subtle dark theme using a dark zinc background and light gray text */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+        /* Style for the container to center content with a max width */
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .project-card {
+            display: flex;
+            flex-direction: column; /* Stacks items vertically on small screens */
+            align-items: flex-start;
+            padding: 1.5rem 0;
+            border-bottom: 1px solid #111111;
+        }
+        .project-card:last-child {
+            border-bottom: none;
+        }
+        .project-title {
+            font-weight: 600;
+            font-size: 1.25rem;
+            color: #ffffff;
+        }
+        .project-description {
+            font-weight: 400;
+            color: #aaaaaa;
+            font-size: 0.95rem;
+        }
+        .project-value {
+            font-weight: 700;
+            font-size: 1rem;
+            color: #ffffff;
+            text-align: left;
+            margin-top: 0.5rem; /* Adds space on mobile */
+        }
+        /* Use Tailwind's responsive classes for medium screens and above */
+        @media (min-width: 768px) {
+            .project-card {
+                flex-direction: row; /* Aligns items horizontally on medium screens and above */
+                justify-content: space-between;
+                align-items: center;
+            }
+            .project-value {
+                text-align: right;
+                margin-top: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="container px-6 md:px-8">
+        <!-- Main Header Section -->
+        <header class="py-16 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold tracking-tighter text-white">RAMA EMPIRE</h1>
+            <p class="mt-4 text-gray-500 text-sm md:text-base">Innovation in Tech, Finance, and AI.</p>
+        </header>
+
+        <!-- Projects Section -->
+        <section class="py-10">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8 text-white">Our Projects</h2>
+            
+            <div class="space-y-4">
+                <!-- Kieseki -->
+                <div class="project-card">
+                    <div class="flex-grow pr-4">
+                        <p class="project-title">Kieseki</p>
+                        <p class="project-description">Sale of child successful pool text packages + automatic delivery system</p>
+                    </div>
+                    <span class="project-value">$30,000</span>
+                </div>
+                
+                <!-- VIRAL The -->
+                <div class="project-card">
+                    <div class="flex-grow pr-4">
+                        <p class="project-title">VIRAL The</p>
+                        <p class="project-description">Social Media Trend Identification Platform in 3 Seconds! (Trial version)</p>
+                    </div>
+                    <span class="project-value">$8,000</span>
+                </div>
+
+                <!-- Kaiketsu -->
+                <div class="project-card">
+                    <div class="flex-grow pr-4">
+                        <p class="project-title">Kaiketsu</p>
+                        <p class="project-description">Python financial analysis tool for business management</p>
+                    </div>
+                    <span class="project-value">$15,000</span>
+                </div>
+                
+                <!-- Web Engine -->
+                <div class="project-card">
+                    <div class="flex-grow pr-4">
+                        <p class="project-title">Web Engine</p>
+                        <p class="project-description">Fake site with Drag&Drop + HTML/CSS/JS output</p>
+                    </div>
+                    <span class="project-value">$40,000</span>
+                </div>
+                
+                <!-- RAMA e-book -->
+                <div class="project-card">
+                    <div class="flex-grow pr-4">
+                        <p class="project-title">RAMA e-book</p>
+                        <p class="project-description">Electronic Book 25 pages of "Successful Path" + Payment System</p>
+                    </div>
+                    <span class="project-value">$5,000</span>
+                </div>
+
+                <!-- RAMA Growth Packs -->
+                <div class="project-card">
+                    <div class="flex-grow pr-4">
+                        <p class="project-title">RAMA Growth Packs</p>
+                        <p class="project-description">100 ideas ready post + story + music and captions for Rushd Instagram / Tik Tok</p>
+                    </div>
+                    <span class="project-value">$10,000</span>
+                </div>
+
+                <!-- Wise Trade -->
+                <div class="project-card">
+                    <div class="flex-grow pr-4">
+                        <p class="project-title">Wise Trade</p>
+                        <p class="project-description">6 Trading View Business Indicators (Pine Script) + Active Website</p>
+                    </div>
+                    <span class="project-value">$25,000</span>
+                </div>
+
+                <!-- Super Gym -->
+                <div class="project-card">
+                    <div class="flex-grow pr-4">
+                        <p class="project-title">Super Gym</p>
+                        <p class="project-description">Intelligent Athletes Management System + Body Analysis (Connect to Google Apps)</p>
+                    </div>
+                    <span class="project-value">$28,000</span>
+                </div>
+
+                <!-- RAMA Paint -->
+                <div class="project-card">
+                    <div class="flex-grow pr-4">
+                        <p class="project-title">RAMA Paint</p>
+                        <p class="project-description">Artwork created by artificial intelligence (ready to print in 6 sizes)</p>
+                    </div>
+                    <span class="project-value">$7,000</span>
+                </div>
+
+                <!-- RAMA Game Studio -->
+                <div class="project-card">
+                    <div class="flex-grow pr-4">
+                        <p class="project-title">RAMA Game Studio</p>
+                        <p class="project-description">Unity (Alpha Version) Fake Seven Hill Nature Game</p>
+                    </div>
+                    <span class="project-value">$50,000</span>
+                </div>
+
+                <!-- RAMA Space Agency -->
+                <div class="project-card">
+                    <div class="flex-grow pr-4">
+                        <p class="project-title">RAMA Space Agency</p>
+                        <p class="project-description">Mock Fake Research Project + Tutorial (PowerPoint)</p>
+                    </div>
+                    <span class="project-value">$500</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Total Value Section -->
+        <section class="py-10 text-center border-t border-b border-gray-800">
+            <h2 class="text-xl md:text-2xl font-bold text-gray-400">Total Value RAMA EMPIRE</h2>
+            <p class="mt-2 text-3xl md:text-4xl font-extrabold text-white">≈ $218,500</p>
+        </section>
+
+        <!-- My Websites Section -->
+        <section class="py-10 text-center">
+            <h2 class="text-2xl md:text-3xl font-bold mb-4 text-white">My Websites</h2>
+            <div class="space-y-2 text-gray-200 text-base md:text-lg">
+                <a href="https://rama-company.github.io/aliakbar/" class="block hover:underline hover:text-white">Personal Website</a>
+                <a href="https://rama-company.github.io/kieseki/" class="block hover:underline hover:text-white">Kieseki</a>
+                <a href="https://rama-company.github.io/JEBAL-GYM/" class="block hover:underline hover:text-white">JEBAL GYM</a>
+                <a href="https://rama-company.github.io/website/" class="block hover:underline hover:text-white">Website</a>
+                <a href="https://rama-company.github.io/web-engine/minimal-landing-builder/" class="block hover:underline hover:text-white">Web Engine / Minimal Landing Builder</a>
+                <a href="https://rama-company.github.io/collection/wise/" class="block hover:underline hover:text-white">Wise Trade / Collection</a>
+            </div>
+            <p class="mt-4 text-xs md:text-sm text-gray-500"></p>
+        </section>
+
+        <!-- Footer -->
+        <footer class="py-6 text-center text-gray-500 text-xs md:text-sm">
+            <p>THANKS GOD</p>
+            <p class="mt-1">&copy; 2025 RAMA EMPIRE. All rights reserved.</p>
+        </footer>
+
+    </main>
+</body>
+</html>
